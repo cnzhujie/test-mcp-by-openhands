@@ -595,7 +595,7 @@ class VolcengineSearchMCPServer:
                 read_stream,
                 write_stream,
                 NotificationOptions(),
-                self.server.initialization_options
+                self.server.create_initialization_options()
             )
     
     async def cleanup(self):
