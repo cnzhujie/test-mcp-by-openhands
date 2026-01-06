@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "volcengine-search": {
+      "command": "python",
+      "args": ["/absolute/path/to/volcengine-search-mcp/main.py"],
+      "env": {
+        "VOLCENGINE_API_KEY": "your_actual_api_key_here"
+      }
+    }
+  }
+}
